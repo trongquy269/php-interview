@@ -1,0 +1,13 @@
+[
+	{
+		"name": "Test",
+		"phone": "0123456789",
+		"email": "test@gmail.com",
+		"password": "$2y$12$jiOOZd7aFjc9MWJH86drzOPscyYBwdF.KLsRJ8/OFGC8Dxtca.EU6"
+	},
+	{
+		"email": "test2@gmail.com",
+		"phone": "0123456789",
+		"password": "$2y$12$jiOOZd7aFjc9MWJH86drzOPscyYBwdF.KLsRJ8/OFGC8Dxtca.EU6"
+	}
+]
